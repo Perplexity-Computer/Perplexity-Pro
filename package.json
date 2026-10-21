@@ -1,0 +1,56 @@
+{
+  "name": "@perplexity-ai/perplexity_ai",
+  "version": "0.39.1",
+  "description": "The official TypeScript library for the Perplexity API",
+  "author": "Perplexity <api@perplexity.ai>",
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "type": "module",
+  "repository": "github:perplexityai/perplexity-node",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@11.17.0",
+  "files": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "dist",
+    "src"
+  ],
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
+    "@commitlint/cli": "^21.2.1",
+    "@commitlint/config-conventional": "^21.2.0",
+    "@types/node": "^26.1.1",
+    "lefthook": "^2.1.10",
+    "oxfmt": "^0.60.0",
+    "oxlint": "^1.75.0",
+    "publint": "^0.3.22",
+    "published-sdk": "npm:@perplexity-ai/perplexity_ai@0.37.0",
+    "typescript": "7.0.2",
+    "typescript-5": "npm:typescript@5.6.1-rc"
+  },
+  "overrides": {
+    "minimatch": "^9.0.5"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./*.js": {
+      "import": "./dist/*.js"
+    },
+    "./*.mjs": {
+      "types": "./dist/*.d.ts",
+      "import": "./dist/*.js"
+    },
+    "./*": {
+      "types": "./dist/*.d.ts",
+      "import": "./dist/*.js"
+    }
+  }
+}
