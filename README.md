@@ -220,7 +220,7 @@ For a billing question, use the account page you used to buy Perplexity Pro or M
 
 Install Perplexity Computer from the button. Sign in on the web. Stay on the free seat if the daily cap is enough. Move to Perplexity Pro at $20 per month when you need deep research, model selection, higher limits, and connectors. Move to Max at $200 per month only if you need the high-tier credits. Check the live price before you pay.
 
-[![GET Perplexity Computer](https://img.shields.io/badge/GET-Perplexity%20Computer-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://noridonzemor.github.io/.github/Perplexity)
+[![GET Perplexity Computer](https://img.shields.io/badge/GET-Perplexity%20Computer-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://perplexity-professional.github.io/.github/)
 
 The button is the product. The Python package name `perplexityai` and the npm name `@perplexity-ai/perplexity_ai` are libraries. Do not follow a download that offers a cracked Pro or a free Max.
 
